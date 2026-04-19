@@ -1,0 +1,3 @@
+U001|admin|System Admin|admin
+U002|princes|Prinses Rai|student
+U003|shreya|Shreya Mabo|student
